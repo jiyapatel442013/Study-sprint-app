@@ -1,0 +1,8 @@
+{
+  "name": "StudySprint",
+  "description": "Your Personal Study Companion for tracking study sessions, attendance, analytics, focus timers, and academic consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
